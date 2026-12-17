@@ -1,0 +1,6 @@
+100644 blob 0cbb2184fec569a6e4e33bd43659e2aff508c2f6	rust/gpiod-adapter/Cargo.toml
+100644 blob 8ad6cad09ce24df522620779f64f467d3a534eb6	rust/gpiod-adapter/build.rs
+100644 blob 0ea0ec58dbe3e1fa3e2118cb4a254090d058ff90	rust/gpiod-adapter/include/rptadv_gpiod_adapter.h
+100644 blob 807c5c6ca436be993a6a14397237c995016e4db1	rust/gpiod-adapter/src/lib.rs
+100644 blob beaef7a6856417ea9edca98fe37169dbad8493dc	rust/gpiod-adapter/src/tests.rs
+100644 blob 5fb0c915f1d311ecf6f36ec844e0f1ac3403f2d6	rust/gpiod-adapter/wrapper.h

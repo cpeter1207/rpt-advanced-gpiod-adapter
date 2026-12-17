@@ -1,0 +1,6 @@
+7ead017cc609498a88d1518bea111cf743bf8d316cb3dfdc3efbd2aa1fa0526d  rust/gpiod-adapter/build.rs
+24169651db7ac87d00b6f7fbcedfcc53b9711a7a162bf64ceecea796a218a975  rust/gpiod-adapter/Cargo.toml
+5b02bc2d3cd206b18adff3389bab3a911a8dce2ed9e6c9ade398cc29523429b6  rust/gpiod-adapter/include/rptadv_gpiod_adapter.h
+1d01351521ac6cd36de7f012b40267253ee38931da5b34b4913acf51fc9507db  rust/gpiod-adapter/src/lib.rs
+c6f09499653973be616481037f2fa7a35a989900cc00d1fda7dc4cd38030c94f  rust/gpiod-adapter/src/tests.rs
+7ddc6b5e425957c19fe36ee25cfb902e0958c5c4103aed8f57d4343d2c9ca014  rust/gpiod-adapter/wrapper.h
